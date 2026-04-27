@@ -9,7 +9,11 @@ BHS2026_Module_Exercise
 
 #Bio
 Name:Isaac Dean Huang
+
 Born:2002
+
 Died:Not yet
+
 Occupation:First year grad student at NTU Biomedical engineering
+
 Spouse:Currently in search
